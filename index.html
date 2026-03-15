@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Together — Shared Budgets & Smart Insights</title>
+    <meta name="description" content="Budget together, not alone. Track spending, share budgets with family & friends, and get smart insights.">
+    <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+            color: #1a1a1a;
+            background: #f8f6f2;
+            line-height: 1.6;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 24px 60px;
+            background: linear-gradient(135deg, #1a6b42, #0f4a2d);
+            color: white;
+        }
+        .hero-icon { font-size: 72px; margin-bottom: 20px; }
+        .hero h1 { font-size: 42px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.5px; }
+        .hero p { font-size: 18px; opacity: 0.85; max-width: 500px; margin: 0 auto 32px; }
+        .badge { display: inline-block; }
+        .badge img { height: 54px; }
+
+        /* Features */
+        .features { padding: 64px 0; }
+        .features h2 { text-align: center; font-size: 28px; margin-bottom: 40px; }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 32px;
+        }
+        .feature { text-align: center; }
+        .feature-icon { font-size: 36px; margin-bottom: 12px; }
+        .feature h3 { font-size: 17px; margin-bottom: 6px; }
+        .feature p { font-size: 14px; color: #666; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid #e5e5e5;
+            color: #888;
+            font-size: 14px;
+        }
+        footer a { color: #1a6b42; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+        .footer-links { margin-bottom: 16px; }
+        .footer-links a { margin: 0 16px; }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 30px; }
+            .hero p { font-size: 16px; }
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-icon">💰</div>
+        <h1>Budget Together</h1>
+        <p>Manage money with the people who matter. Track spending, share budgets, and get smart insights.</p>
+        <a class="badge" href="https://apps.apple.com/app/budget-together/idYOUR_APP_ID">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+        </a>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Everything you need to budget smarter</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-icon">👥</div>
+                    <h3>Shared Budgets</h3>
+                    <p>Invite family, friends, or roommates. Everyone sees the same real-time numbers.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💱</div>
+                    <h3>Multi-Currency</h3>
+                    <p>20+ currencies with real-time exchange rates. Perfect for travelers.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📊</div>
+                    <h3>Smart Insights</h3>
+                    <p>Budget Health Score, spending trends, and personalized tips.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Recurring Transactions</h3>
+                    <p>Auto-log rent, subscriptions, and salary. One less thing to remember.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⌚</div>
+                    <h3>Works Everywhere</h3>
+                    <p>iPhone, iPad, Mac, Apple Watch, and home screen widgets.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🗣️</div>
+                    <h3>Siri & Shortcuts</h3>
+                    <p>Add transactions by voice or automate with Shortcuts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="privacy">Privacy Policy</a>
+            <a href="terms">Terms of Use</a>
+            <a href="support">Support</a>
+        </div>
+        <p>&copy; 2026 Budget Together. All rights reserved.</p>
+    </footer>
+</body>
+</html>
